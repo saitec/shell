@@ -1,0 +1,11 @@
+{
+  "name": "shell",
+  "version": "0.1.0-alpha",
+  "description": "One screen a brand and a ShopOS company share. It grows into the brand's own software.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 4720 --directory site",
+    "test": "node --test test/*.test.mjs"
+  }
+}
